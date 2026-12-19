@@ -21,9 +21,3 @@ Cloud Platforms:
   - Azure
   - Hetzner
   - Stackit
-
-## Currently working on:
-
-- [Ecomps](https://github.com/Boobles-cloud/ecomps):
-  This will be a e-commerce platform for small retail businesses.
-  Currently under development.
